@@ -5,6 +5,9 @@ settings:
   excludeLinksFromLockfile: false
 
 patchedDependencies:
+  '@auto-it/core@11.3.6':
+    hash: 7348abdff98f4b4f40c0ae8225b3979f5ea6f44ddd650c8d6aabba63786c7571
+    path: patches/@auto-it__core@11.3.6.patch
   flipper-pkg-lib:
     hash: 663409f34b29aa343185d69669e0de3b6cea83783d25f46a1ec4b747359a44f3
     path: patches/flipper-pkg-lib.patch
@@ -14,10 +17,10 @@ importers:
   .:
     dependencies:
       '@auto-it/omit-release-notes':
-        specifier: ^11.3.3
+        specifier: 11.3.6
         version: 11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
       '@auto-it/version-file':
-        specifier: ^11.3.3
+        specifier: 11.3.6
         version: 11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
       '@babel/plugin-transform-react-jsx-source':
         specifier: ^7.23.3
@@ -233,8 +236,8 @@ importers:
         specifier: 1.0.0
         version: 1.0.0(jsonc-parser@2.3.1)
       auto:
-        specifier: ^10.37.2
-        version: 10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
+        specifier: 11.3.6
+        version: 11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
       chalk:
         specifier: ^4.0.1
         version: 4.1.2
@@ -644,22 +647,9 @@ packages:
     peerDependencies:
       react: '>=16.9.0'
 
-  '@auto-it/bot-list@10.46.0':
-    resolution: {integrity: sha512-QkkBgQVi1g/1Tpxcs3Hm3zTzaaM0xjiIRt5xEA6TRM/ULdgEqY+Jk/w1fJZe9GVF+53mwRfqGtQeJirilMBH6g==, tarball: https://registry.npmjs.org/@auto-it/bot-list/-/bot-list-10.46.0.tgz}
-    engines: {node: '>=10.x'}
-
   '@auto-it/bot-list@11.3.6':
     resolution: {integrity: sha512-BtFOhGv+V47TAYr77uiFz0l807g655Wcui/1KOJpqUYvF07MjG3+D8Ob4sMl8ewDQfgtAMTJKJF3S7AUdKPQng==, tarball: https://registry.npmjs.org/@auto-it/bot-list/-/bot-list-11.3.6.tgz}
     engines: {node: '>=10.x'}
-
-  '@auto-it/core@10.46.0':
-    resolution: {integrity: sha512-68jWcUuQBFCjgUvEWa64ENeRPULFYiaFpo37H6SUuLcZ2XBD+Bt4Y0yqHWjs6F5g19S7pzOYe25SxWf+U0J4LQ==, tarball: https://registry.npmjs.org/@auto-it/core/-/core-10.46.0.tgz}
-    peerDependencies:
-      '@types/node': '*'
-      typescript: '>=2.7'
-    peerDependenciesMeta:
-      '@types/node':
-        optional: true
 
   '@auto-it/core@11.3.6':
     resolution: {integrity: sha512-OE7feN8pbpcSCiWaOHYah+oXsinhJ6OfDrsLyPywNSfEPjal4q18ss2iQX1zTmrFIEjDSmptdjqlmwx+dm/8wQ==, tarball: https://registry.npmjs.org/@auto-it/core/-/core-11.3.6.tgz}
@@ -670,21 +660,18 @@ packages:
       '@types/node':
         optional: true
 
-  '@auto-it/npm@10.46.0':
-    resolution: {integrity: sha512-hvwXxRJE70ay4/CMEDtILZvefXqmo+jp/w8FEu4Bo1Kq96AREfH9cO+mgj1nPon5yg353SCcupGV3OyoZt18iw==, tarball: https://registry.npmjs.org/@auto-it/npm/-/npm-10.46.0.tgz}
+  '@auto-it/npm@11.3.6':
+    resolution: {integrity: sha512-yKYvlBcIRIOlFLJFpAq2ipdGihqyxAf5KZ9YeDxF/xN54XUV5A5kQqohSpAckxpWKBwxPIKODdLyY5Y0Tm0qfQ==, tarball: https://registry.npmjs.org/@auto-it/npm/-/npm-11.3.6.tgz}
 
   '@auto-it/omit-release-notes@11.3.6':
     resolution: {integrity: sha512-irL7Ok7snZP0o83yrGFs+LDapjoh49cxQ6SYSYn8aWCCRE7p4ugxIzx3zvGvofkNvKIyW/QxzuKtqKglDP1rDw==, tarball: https://registry.npmjs.org/@auto-it/omit-release-notes/-/omit-release-notes-11.3.6.tgz}
 
-  '@auto-it/package-json-utils@10.46.0':
-    resolution: {integrity: sha512-dl0VW3oJ/JfyuXlVucLlsBaQH69GTkTXLSq9JZ723hT55/owcywDpSlD4YH158hm7Lv5CdHw2u3z60XUlqa6xQ==, tarball: https://registry.npmjs.org/@auto-it/package-json-utils/-/package-json-utils-10.46.0.tgz}
+  '@auto-it/package-json-utils@11.3.6':
+    resolution: {integrity: sha512-j1GT9alk4kJoyyuAxqqHD7okHQjJuJXeAMTMRt4ZpjDjElPuPbxvzjM+QZNuxaMTyjxRoT2YbFyx0uIt7pqXlQ==, tarball: https://registry.npmjs.org/@auto-it/package-json-utils/-/package-json-utils-11.3.6.tgz}
     engines: {node: '>=10.x'}
 
-  '@auto-it/released@10.46.0':
-    resolution: {integrity: sha512-U0XYvkcPoO4c4WiJz6PQ8jUOMEH1EjxXRGyvaaZWfZOtr2vquvGDIAs6ntekURcNs75H780K49es18mTLgz9/g==, tarball: https://registry.npmjs.org/@auto-it/released/-/released-10.46.0.tgz}
-
-  '@auto-it/version-file@10.46.0':
-    resolution: {integrity: sha512-V5HEQyGHPCFzH8Fj7RlBebgZ83P0QYXpNTtzPF6az4NLoNvaeZmqkirhx7WEasggVvyfX56GlM6df5jwXXfi7g==, tarball: https://registry.npmjs.org/@auto-it/version-file/-/version-file-10.46.0.tgz}
+  '@auto-it/released@11.3.6':
+    resolution: {integrity: sha512-mhe1QjEylUjONE24LUij3A0BCXvadABhbyPS+Jxq6hFS5Rh/gkOmxSuCa1HpO6DSsVdM0gOSF8ZYhUJ/9vHT8A==, tarball: https://registry.npmjs.org/@auto-it/released/-/released-11.3.6.tgz}
 
   '@auto-it/version-file@11.3.6':
     resolution: {integrity: sha512-dtf2T02ryIdX1GWQ9jeLW7EQj1IOBNFQX4BGS2uAddjszsd65hYNoRFMzQ+T/tr7j5Fn9RDaxXLamwYfaSPn9Q==, tarball: https://registry.npmjs.org/@auto-it/version-file/-/version-file-11.3.6.tgz}
@@ -4902,6 +4889,9 @@ packages:
   '@smithy/smithy-client@4.6.3':
     resolution: {integrity: sha512-K27LqywsaqKz4jusdUQYJh/YP2VbnbdskZ42zG8xfV+eovbTtMc2/ZatLWCfSkW0PDsTUXlpvlaMyu8925HsOw==, tarball: https://registry.npmjs.org/@smithy/smithy-client/-/smithy-client-4.6.3.tgz}
     engines: {node: '>=18.0.0'}
+    deprecated: |-
+      Deprecated due to a bug in custom logger data redaction. Upgrade to the latest version. If you used a custom logger with
+        this version, review your logs and rotate any credentials or other secrets. See https://github.com/aws/aws-sdk-js-v3/issues/8393.
 
   '@smithy/types@4.5.0':
     resolution: {integrity: sha512-RkUpIOsVlAwUIZXO1dsz8Zm+N72LClFfsNqf173catVlvRZiwPy0x2u0JLEA4byreOPKDZPGjmPDylMoP8ZJRg==, tarball: https://registry.npmjs.org/@smithy/types/-/types-4.5.0.tgz}
@@ -6121,8 +6111,8 @@ packages:
     resolution: {integrity: sha512-KbWgR8wOYRAPekEmMXrYYdc7BRyhn2Ftk7KWfMUnQ43hFdojWEFRxhhRUm3/OFEdPa1r0KAvTTg9YQK57xTe0g==, tarball: https://registry.npmjs.org/author-regex/-/author-regex-1.0.0.tgz}
     engines: {node: '>=0.8'}
 
-  auto@10.46.0:
-    resolution: {integrity: sha512-LUsn5SWyM6Qdz2i1h4YyDpBYlOUQ0Z+ZcQhDTu8DLLoUuUP4cGf79MCdpRpM1LQVbkqZ2WWi8s/QM4it/FmRjw==, tarball: https://registry.npmjs.org/auto/-/auto-10.46.0.tgz}
+  auto@11.3.6:
+    resolution: {integrity: sha512-Db13X4WVNPzPtWKSoiOzhfW2g3zNUTDR1X3wkQPdIW21xtajwm5Taqg3BXWR2u7/45W0bU+6YykVgioNRwrwIw==, tarball: https://registry.npmjs.org/auto/-/auto-11.3.6.tgz}
     engines: {node: '>=10.x'}
     hasBin: true
 
@@ -8055,6 +8045,7 @@ packages:
   http-call@5.3.0:
     resolution: {integrity: sha512-ahwimsC23ICE4kPl9xTBjKB4inbRaeLyZeRunC/1Jy/Z6X8tv22MEAjK+KBOMSVLaqXPTTmd8638waVIKLGx2w==, tarball: https://registry.npmjs.org/http-call/-/http-call-5.3.0.tgz}
     engines: {node: '>=8.0.0'}
+    deprecated: Renamed to @heroku/http-call — please install @heroku/http-call instead.
 
   http-errors@2.0.0:
     resolution: {integrity: sha512-FtwrG/euBzaEjYeRqOgly7G0qviiXoJWnvEH2Z1plBdXgbyjv34pHTSb9zoeHMyDy33+DWy5Wt9Wo+TURtOYSQ==, tarball: https://registry.npmjs.org/http-errors/-/http-errors-2.0.0.tgz}
@@ -8129,6 +8120,7 @@ packages:
   image-size@0.6.3:
     resolution: {integrity: sha512-47xSUiQioGaB96nqtp5/q55m0aBQSQdyIloMOc/x+QVTDZLNmXE892IIDrJ0hM1A5vcNUDD5tDffkSP5lCaIIA==, tarball: https://registry.npmjs.org/image-size/-/image-size-0.6.3.tgz}
     engines: {node: '>=4.0'}
+    deprecated: Please migrate to image-size@2.x
     hasBin: true
 
   immer@10.1.3:
@@ -11171,10 +11163,6 @@ packages:
   tapable-ts@0.2.4:
     resolution: {integrity: sha512-CKej5YdHXHZtpzJ3MHF1ADeMNVF+qiiL3xGRo0cXWqfd8BbZmjV/8KYSoXHiAhsFWYcPyxoabS61p6VxkrwBRA==, tarball: https://registry.npmjs.org/tapable-ts/-/tapable-ts-0.2.4.tgz}
 
-  tapable@2.2.3:
-    resolution: {integrity: sha512-ZL6DDuAlRlLGghwcfmSn9sK3Hr6ArtyudlSAiCqQ6IfE+b+HHbydbYDIG15IfS5do+7XQQBdBiubF/cV2dnDzg==, tarball: https://registry.npmjs.org/tapable/-/tapable-2.2.3.tgz}
-    engines: {node: '>=6'}
-
   tapable@2.3.0:
     resolution: {integrity: sha512-g9ljZiwki/LfxmQADO3dEY1CbpmXT5Hm2fJ+QaGKwSXUylMybePR7/67YW7jOrrvjEgL1Fmz5kzyAjWVWLlucg==, tarball: https://registry.npmjs.org/tapable/-/tapable-2.3.0.tgz}
     engines: {node: '>=6'}
@@ -12212,62 +12200,9 @@ snapshots:
       resize-observer-polyfill: 1.5.1
       throttle-debounce: 5.0.2
 
-  '@auto-it/bot-list@10.46.0': {}
-
   '@auto-it/bot-list@11.3.6': {}
 
-  '@auto-it/core@10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
-    dependencies:
-      '@auto-it/bot-list': 10.46.0
-      '@endemolshinegroup/cosmiconfig-typescript-loader': 3.0.2(cosmiconfig@7.0.0)(typescript@5.8.3)
-      '@octokit/core': 3.6.0
-      '@octokit/plugin-enterprise-compatibility': 1.3.0
-      '@octokit/plugin-retry': 3.0.9
-      '@octokit/plugin-throttling': 3.7.0(@octokit/core@3.6.0)
-      '@octokit/rest': 18.12.0
-      await-to-js: 3.0.0
-      chalk: 4.1.2
-      cosmiconfig: 7.0.0
-      deepmerge: 4.3.1
-      dotenv: 8.6.0
-      endent: 2.1.0
-      enquirer: 2.4.1
-      env-ci: 5.5.0
-      fast-glob: 3.3.3
-      fp-ts: 2.16.11
-      fromentries: 1.3.2
-      gitlog: 4.0.8
-      https-proxy-agent: 5.0.1
-      import-cwd: 3.0.0
-      import-from: 3.0.0
-      io-ts: 2.2.22(fp-ts@2.16.11)
-      lodash.chunk: 4.2.0
-      log-symbols: 4.1.0
-      node-fetch: 2.6.7
-      parse-author: 2.0.0
-      parse-github-url: 1.0.2
-      pretty-ms: 7.0.1
-      requireg: 0.2.2
-      semver: 7.7.2
-      signale: 1.4.0
-      tapable: 2.2.3
-      terminal-link: 2.1.1
-      tinycolor2: 1.6.0
-      ts-node: 10.9.2(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
-      tslib: 2.1.0
-      type-fest: 0.21.3
-      typescript: 5.8.3
-      typescript-memoize: 1.1.1
-      url-join: 4.0.1
-    optionalDependencies:
-      '@types/node': 24.5.2
-    transitivePeerDependencies:
-      - '@swc/core'
-      - '@swc/wasm'
-      - encoding
-      - supports-color
-
-  '@auto-it/core@11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
+  '@auto-it/core@11.3.6(patch_hash=7348abdff98f4b4f40c0ae8225b3979f5ea6f44ddd650c8d6aabba63786c7571)(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
     dependencies:
       '@auto-it/bot-list': 11.3.6
       '@endemolshinegroup/cosmiconfig-typescript-loader': 3.0.2(cosmiconfig@7.0.0)(typescript@5.8.3)
@@ -12299,7 +12234,7 @@ snapshots:
       parse-github-url: 1.0.2
       pretty-ms: 7.0.1
       requireg: 0.2.2
-      semver: 7.7.2
+      semver: 7.8.5
       signale: 1.4.0
       tapable: 2.3.0
       terminal-link: 2.1.1
@@ -12318,10 +12253,10 @@ snapshots:
       - encoding
       - supports-color
 
-  '@auto-it/npm@10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
+  '@auto-it/npm@11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
     dependencies:
-      '@auto-it/core': 10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
-      '@auto-it/package-json-utils': 10.46.0
+      '@auto-it/core': 11.3.6(patch_hash=7348abdff98f4b4f40c0ae8225b3979f5ea6f44ddd650c8d6aabba63786c7571)(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
+      '@auto-it/package-json-utils': 11.3.6
       await-to-js: 3.0.0
       endent: 2.1.0
       env-ci: 5.5.0
@@ -12329,7 +12264,7 @@ snapshots:
       get-monorepo-packages: 1.3.0
       io-ts: 2.2.22(fp-ts@2.16.11)
       registry-url: 5.1.0
-      semver: 7.7.2
+      semver: 7.8.5
       tslib: 2.1.0
       typescript-memoize: 1.1.1
       url-join: 4.0.1
@@ -12344,7 +12279,7 @@ snapshots:
 
   '@auto-it/omit-release-notes@11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
     dependencies:
-      '@auto-it/core': 11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
+      '@auto-it/core': 11.3.6(patch_hash=7348abdff98f4b4f40c0ae8225b3979f5ea6f44ddd650c8d6aabba63786c7571)(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
       fp-ts: 2.16.11
       io-ts: 2.2.22(fp-ts@2.16.11)
       tslib: 2.1.0
@@ -12356,15 +12291,15 @@ snapshots:
       - supports-color
       - typescript
 
-  '@auto-it/package-json-utils@10.46.0':
+  '@auto-it/package-json-utils@11.3.6':
     dependencies:
       parse-author: 2.0.0
       parse-github-url: 1.0.2
 
-  '@auto-it/released@10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
+  '@auto-it/released@11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
     dependencies:
-      '@auto-it/bot-list': 10.46.0
-      '@auto-it/core': 10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
+      '@auto-it/bot-list': 11.3.6
+      '@auto-it/core': 11.3.6(patch_hash=7348abdff98f4b4f40c0ae8225b3979f5ea6f44ddd650c8d6aabba63786c7571)(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
       deepmerge: 4.3.1
       fp-ts: 2.16.11
       io-ts: 2.2.22(fp-ts@2.16.11)
@@ -12377,27 +12312,12 @@ snapshots:
       - supports-color
       - typescript
 
-  '@auto-it/version-file@10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
-    dependencies:
-      '@auto-it/core': 10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
-      fp-ts: 2.16.11
-      io-ts: 2.2.22(fp-ts@2.16.11)
-      semver: 7.7.2
-      tslib: 1.10.0
-    transitivePeerDependencies:
-      - '@swc/core'
-      - '@swc/wasm'
-      - '@types/node'
-      - encoding
-      - supports-color
-      - typescript
-
   '@auto-it/version-file@11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)':
     dependencies:
-      '@auto-it/core': 11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
+      '@auto-it/core': 11.3.6(patch_hash=7348abdff98f4b4f40c0ae8225b3979f5ea6f44ddd650c8d6aabba63786c7571)(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
       fp-ts: 2.16.11
       io-ts: 2.2.22(fp-ts@2.16.11)
-      semver: 7.7.2
+      semver: 7.8.5
       tslib: 1.10.0
     transitivePeerDependencies:
       - '@swc/core'
@@ -15990,7 +15910,7 @@ snapshots:
       '@oclif/help': 1.0.15(supports-color@8.1.1)
       '@oclif/parser': 3.8.17
       debug: 4.4.3(supports-color@8.1.1)
-      semver: 7.7.2
+      semver: 7.8.5
     transitivePeerDependencies:
       - supports-color
 
@@ -16001,7 +15921,7 @@ snapshots:
       '@oclif/help': 1.0.15(supports-color@8.1.1)
       '@oclif/parser': 3.8.17
       debug: 4.4.3(supports-color@8.1.1)
-      semver: 7.7.2
+      semver: 7.8.5
     transitivePeerDependencies:
       - supports-color
 
@@ -16012,7 +15932,7 @@ snapshots:
       '@oclif/help': 1.0.15(supports-color@8.1.1)
       '@oclif/parser': 3.8.17
       debug: 4.4.3(supports-color@8.1.1)
-      semver: 7.7.2
+      semver: 7.8.5
     transitivePeerDependencies:
       - supports-color
 
@@ -16129,7 +16049,7 @@ snapshots:
       is-wsl: 2.2.0
       lilconfig: 3.1.3
       minimatch: 9.0.5
-      semver: 7.7.2
+      semver: 7.8.5
       string-width: 4.2.3
       supports-color: 8.1.1
       tinyglobby: 0.2.15
@@ -16231,7 +16151,7 @@ snapshots:
       debug: 4.4.3(supports-color@8.1.1)
       http-call: 5.3.0
       lodash.template: 4.5.0
-      semver: 7.7.2
+      semver: 7.8.5
     transitivePeerDependencies:
       - '@swc/core'
       - '@swc/wasm'
@@ -18439,7 +18359,7 @@ snapshots:
       prompts: 2.4.2
       puppeteer-core: 2.1.1
       read-pkg-up: 7.0.1
-      semver: 7.7.2
+      semver: 7.8.5
       strip-json-comments: 3.1.1
       tempy: 1.0.1
       ts-dedent: 2.2.0
@@ -19301,7 +19221,7 @@ snapshots:
       debug: 4.4.3(supports-color@8.1.1)
       globby: 11.1.0
       is-glob: 4.0.3
-      semver: 7.7.2
+      semver: 7.8.5
       tsutils: 3.21.0(typescript@5.8.3)
     optionalDependencies:
       typescript: 5.8.3
@@ -19318,7 +19238,7 @@ snapshots:
       fast-glob: 3.3.3
       is-glob: 4.0.3
       minimatch: 9.0.5
-      semver: 7.7.2
+      semver: 7.8.5
       ts-api-utils: 2.1.0(typescript@5.8.3)
       typescript: 5.8.3
     transitivePeerDependencies:
@@ -19985,12 +19905,12 @@ snapshots:
 
   author-regex@1.0.0: {}
 
-  auto@10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3):
+  auto@11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3):
     dependencies:
-      '@auto-it/core': 10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
-      '@auto-it/npm': 10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
-      '@auto-it/released': 10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
-      '@auto-it/version-file': 10.46.0(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
+      '@auto-it/core': 11.3.6(patch_hash=7348abdff98f4b4f40c0ae8225b3979f5ea6f44ddd650c8d6aabba63786c7571)(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
+      '@auto-it/npm': 11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
+      '@auto-it/released': 11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
+      '@auto-it/version-file': 11.3.6(@swc/core@1.3.74)(@types/node@24.5.2)(typescript@5.8.3)
       await-to-js: 3.0.0
       chalk: 4.1.2
       command-line-application: 0.10.1
@@ -20448,7 +20368,7 @@ snapshots:
       natural-orderby: 2.0.3
       object-treeify: 1.1.33
       password-prompt: 1.1.3
-      semver: 7.7.2
+      semver: 7.8.5
       string-width: 4.2.3
       strip-ansi: 6.0.1
       supports-color: 8.1.1
@@ -20478,7 +20398,7 @@ snapshots:
       natural-orderby: 2.0.3
       object-treeify: 1.1.33
       password-prompt: 1.1.3
-      semver: 7.7.2
+      semver: 7.8.5
       string-width: 4.2.3
       strip-ansi: 6.0.1
       supports-color: 8.1.1
@@ -21988,7 +21908,7 @@ snapshots:
       npm-api: 1.0.1
       p-filter: 2.1.0
       p-map: 4.0.0
-      semver: 7.7.2
+      semver: 7.8.5
       tmp: 0.2.5
     transitivePeerDependencies:
       - debug
@@ -23053,7 +22973,7 @@ snapshots:
       lodash.isstring: 4.0.1
       lodash.once: 4.1.1
       ms: 2.1.3
-      semver: 7.7.2
+      semver: 7.8.5
 
   jsx-ast-utils@3.3.5:
     dependencies:
@@ -24095,7 +24015,7 @@ snapshots:
   normalize-package-data@6.0.2:
     dependencies:
       hosted-git-info: 7.0.2
-      semver: 7.7.2
+      semver: 7.8.5
       validate-npm-package-license: 3.0.4
 
   normalize-path@3.0.0: {}
@@ -25946,7 +25866,7 @@ snapshots:
       get-stdin: 9.0.0
       git-hooks-list: 3.2.0
       is-plain-obj: 4.1.0
-      semver: 7.7.2
+      semver: 7.8.5
       sort-object-keys: 1.1.3
       tinyglobby: 0.2.15
 
@@ -26245,8 +26165,6 @@ snapshots:
   tailwind-merge@2.6.0: {}
 
   tapable-ts@0.2.4: {}
-
-  tapable@2.2.3: {}
 
   tapable@2.3.0: {}
 
