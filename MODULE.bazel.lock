@@ -448,7 +448,7 @@
         "bzlTransitiveDigest": "aVqwKoRPrSXO367SJABlye04kmpR/9VM2xiXB3nh3Ls=",
         "usagesDigest": "qH5h0y49b/BYrI5SRoLkSpQctbXmqG8KSHgoA8eopCE=",
         "recordedFileInputs": {
-          "@@//package.json": "6d10828f519b2d0e94f362755ea9fd5b1efcb05830016c974d125dcd40bd48d2"
+          "@@//package.json": "e9e8a7634d4f0056e5684ef71f1dad3c32b92f19092fa358842e08867435ac42"
         },
         "recordedDirentsInputs": {},
         "envVariables": {},
