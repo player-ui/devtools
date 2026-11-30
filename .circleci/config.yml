@@ -15,7 +15,7 @@ orbs:
 executors:
   base:
     docker:
-      - image: docker.io/playerui/bazel-docker
+      - image: docker.io/playerui/bazel-docker:latest
     working_directory: ~/devtools
     resource_class: xlarge
     environment:
@@ -43,6 +43,17 @@ executors:
       TZ: "/usr/share/zoneinfo/America/Los_Angeles"
 
 commands:
+  setup_auth:
+    description: Configure authentication for deployments
+    steps:
+      # SPM Publishing deploy key
+      - add_ssh_keys:
+          fingerprints:
+            - "SHA256:RhnscAi+Ary3YJrwH2O44cTFkszCXAsx8YLECueVzIA"
+      - run: mkdir -p ~/.ssh/ && echo -e "Host github.com\n\tStrictHostKeyChecking no\n" > ~/.ssh/config
+      - run: git config --global user.name "Intuit Service"
+      - run: git config --global user.email "opensource-svc@intuit.com"
+
   auto_shipit:
     description: Perform Auto shipit
     steps:
@@ -54,31 +65,24 @@ commands:
             - v1-bazel-cache-core-{{ .Branch }}
             - v1-bazel-cache-core-main
 
-      # SPM Publishing deploy key
-      - add_ssh_keys:
-          fingerprints:
-            - "SHA256:RhnscAi+Ary3YJrwH2O44cTFkszCXAsx8YLECueVzIA"
-
-      - run: mkdir -p ~/.ssh/ && echo -e "Host github.com\n\tStrictHostKeyChecking no\n" >> ~/.ssh/config
+      - setup_auth
       - run: echo "//registry.npmjs.com/:_authToken=$NPM_TOKEN" >> ~/.npmrc
-      - run: git config --global user.name "Intuit Service"
-      - run: git config --global user.email "opensource-svc@intuit.com"
       - run: |
           echo -e $GPG_KEY | gpg --import --batch
           echo -e "pinentry-mode loopback\npassphrase $DEPLOY_MAVEN_GPG_PASSPHRASE" > ~/.gnupg/gpg.conf
-      - run: |
-          source ~/.bashrc
-          npx auto shipit --only-graduate-with-release-label -vv
+      - run:
+          command: |
+            source ~/.bashrc
+            npx pnpm@10.12.1 install --frozen-lockfile
+            npx pnpm@10.12.1 exec auto shipit -vv --only-graduate-with-release-label
+          no_output_timeout: 40m
 
 jobs:
   setup:
     executor: minimal
     steps:
-      - checkout
-
-      - restore_cache:
-          keys:
-            - v1-dependencies-{ { checksum "package.json" }}
+      - checkout:
+          method: full
 
       - persist_to_workspace:
           root: .
@@ -129,11 +133,6 @@ jobs:
           at: ~/devtools
 
       - run: bazel build --config=ci -- $(bazel query 'filter("native_bundle$", //...)')
-
-      - save_cache:
-          paths:
-            - node_modules
-          key: v1-dependencies-{ { checksum "package.json" }}
 
       - persist_to_workspace:
           root: .

@@ -15,8 +15,8 @@
     ]
   },
   "dependencies": {
-    "@auto-it/omit-release-notes": "^11.3.3",
-    "@auto-it/version-file": "^11.3.3",
+    "@auto-it/omit-release-notes": "11.3.6",
+    "@auto-it/version-file": "11.3.6",
     "@babel/plugin-transform-react-jsx-source": "^7.23.3",
     "@babel/preset-env": "^7.23.3",
     "@babel/preset-react": "^7.23.3",
@@ -88,7 +88,7 @@
     "@typescript-eslint/parser": "^5.62.0",
     "@vitejs/plugin-react": "^4.2.1",
     "@vitest/coverage-v8": "^3.2.3",
-    "auto": "^10.37.2",
+    "auto": "11.3.6",
     "chalk": "^4.0.1",
     "cosmiconfig": "^7.0.1",
     "cross-fetch": "^3.0.5",
@@ -159,6 +159,7 @@
   "pnpm": {
     "onlyBuiltDependencies": [],
     "patchedDependencies": {
+      "@auto-it/core@11.3.6": "patches/@auto-it__core@11.3.6.patch",
       "flipper-pkg-lib": "patches/flipper-pkg-lib.patch"
     }
   }
