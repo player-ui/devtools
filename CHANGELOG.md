@@ -1,3 +1,27 @@
+# 1.1.0 (Mon Dec 14 2026)
+
+#### 🚀 Enhancement
+
+- Consume data via context plugin [#37](https://github.com/player-ui/devtools/pull/37) ([@tmarmer](https://github.com/tmarmer))
+
+#### 🐛 Bug Fix
+
+- Release main [#44](https://github.com/player-ui/devtools/pull/44) ([@intuit-svc](https://github.com/intuit-svc))
+- Update module lock [#43](https://github.com/player-ui/devtools/pull/43) ([@KetanReddy](https://github.com/KetanReddy))
+- Fix Release [#42](https://github.com/player-ui/devtools/pull/42) ([@KetanReddy](https://github.com/KetanReddy))
+- fix: profiler slowdown bug [#40](https://github.com/player-ui/devtools/pull/40) ([@AngelaVilladiego](https://github.com/AngelaVilladiego))
+- [fix] subscriber leak [#41](https://github.com/player-ui/devtools/pull/41) ([@cehan-Chloe](https://github.com/cehan-Chloe))
+
+#### Authors: 5
+
+- [@intuit-svc](https://github.com/intuit-svc)
+- Angela Villadiego ([@AngelaVilladiego](https://github.com/AngelaVilladiego))
+- Chloe ([@cehan-Chloe](https://github.com/cehan-Chloe))
+- Ketan Reddy ([@KetanReddy](https://github.com/KetanReddy))
+- Thomas Marmer ([@tmarmer](https://github.com/tmarmer))
+
+---
+
 # 1.0.1-next.1 (Wed Nov 18 2026)
 
 #### 🐛 Bug Fix
